@@ -5,7 +5,7 @@ $foo = new Data();
 ```
 
 ### append(mixed $item)
-Appends $item to the end of the collection.
+Appends `$item` to the end of the collection.
 ```
 $foo->append(['name' => 'value']);
 $foo->append($variable);
