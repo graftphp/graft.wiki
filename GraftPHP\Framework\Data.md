@@ -4,6 +4,8 @@ Convenient container for manipulating the output of database select queries, or 
 $foo = new Data();
 ```
 
+## Methods
+
 ### append(mixed $item)
 Appends `$item` to the end of the collection.
 ```
