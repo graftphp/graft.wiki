@@ -1,5 +1,8 @@
 Welcome to the graft wiki!
 
+## Getting Started
+[Installation](Installation)
+
 ## Class Reference
 
 * GraftPHP\Framework\Controller
